@@ -91,13 +91,16 @@
 | [**Data-Lakehouse-Workflow**](https://github.com/nihalnouha/Data-Lakehouse-Workflow) | Modern lakehouse on Docker: Airflow orchestration, dbt transformations, Iceberg storage, Trino queries, BI on top | Airflow · dbt · Iceberg · Trino · Docker |
 | [**Stream-Data**](https://github.com/nihalnouha/Stream-Data) | Real-time pipeline consuming a Kafka topic, transforming with Spark and writing to Cassandra | Spark Streaming · Kafka · Cassandra |
 | [**Advanced-Data-Engineering-with-AI-Models**](https://github.com/nihalnouha/Advanced-Data-Engineering-with-AI-Models) | AI-assisted data cleaning, smarter visualizations and predictive analytics with Pandas | Python · Pandas · AI |
+| [**nl2sql-assistant**](https://github.com/nihalnouha/nl2sql-assistant) | Plain-English questions to validated read-only SQL with a local LLM, self-correcting retries, and an execution-accuracy benchmark (14/16) | Python · Ollama · SQLite · FastAPI |
+| [**doc-qa-rag-agent**](https://github.com/nihalnouha/doc-qa-rag-agent) | Technical document Q&A: single-pass RAG baseline vs a multi-step search-or-answer agent, framework-free, with a side-by-side evaluation | Python · FAISS · Ollama · FastAPI |
+| [**llm-output-eval-lab**](https://github.com/nihalnouha/llm-output-eval-lab) | An LLM writes data-catalog docs from table metadata; rules and an LLM judge check each draft, and planted errors test the checks | Python · Ollama · LLM-as-Judge |
 | [**nouhaila-portfolio**](https://github.com/nihalnouha/nouhaila-portfolio) | Source of my portfolio site, deployed on Vercel | HTML · CSS · JavaScript |
 
 ### 🧠 More projects on my portfolio
 
 **Data engineering:** Cloud Lakehouse on Azure Databricks · Distributed ETL with PySpark & Airflow · Unified data warehouse MongoDB → PostgreSQL (dlt, dbt) · WeSport coaching platform (PostgreSQL JSONB, Socket.io)
 <br/>
-**Generative AI:** Multi-step RAG agent · LangGraph multi-agent orchestration · LLM fine-tuning with LoRA/QLoRA · NL-to-SQL assistant with Ollama · LLM evaluation lab
+**Generative AI:** LangGraph multi-agent orchestration · LLM fine-tuning with LoRA/QLoRA
 
 👉 **[nouhaila-elhaou.vercel.app](https://nouhaila-elhaou.vercel.app/#projects)**
 
